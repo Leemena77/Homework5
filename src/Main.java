@@ -43,40 +43,38 @@ public class Main {
                 }
             } else {
                 System.out.println("Год должен быть больше 1584");
-                System.out.println("Задача 4");
             }
-            int deliveryDistance = 95;
-            if (deliveryDistance <= 20) {
-                System.out.println("Доставка сутки");
-            }
-            if (deliveryDistance > 20 && deliveryDistance <= 60) {
-                System.out.println("Доставка 2 суток");
-            }
-            if (deliveryDistance > 60 && deliveryDistance <= 100) {
-                System.out.println("Доставка 3 суток");
-            }
-            if (deliveryDistance > 100) {
-                System.out.println("Доставки нет");
-            }
-            {
-                System.out.println("Задача 5");
-            }
-            int monthNumber = 12;
-            switch (monthNumber) {
-                case 12, 1, 2:
-                    System.out.println("Это зима!");
-                    break;
-                case 6, 7, 8:
-                    System.out.println("Это лето");
-                    break;
-                case 9, 10, 11:
-                    System.out.println("Это осень");
-                    break;
-                case 3, 4, 5:
-                    System.out.println("Это весна");
-                default:
-                    System.out.println("В году всего 12 месяцев");
-            }
+
+            System.out.println("Задача 4");
+        }
+        int deliveryDistance = 95;
+        if (deliveryDistance <= 20) {
+            System.out.println("Доставка сутки");
+        } else if (deliveryDistance > 20 && deliveryDistance <= 60) {
+            System.out.println("Доставка 2 суток");
+        } else if (deliveryDistance > 60 && deliveryDistance <= 100) {
+            System.out.println("Доставка 3 суток");
+        } else if (deliveryDistance > 100) {
+            System.out.println("Доставки нет");
+        }
+        {
+            System.out.println("Задача 5");
+        }
+        int monthNumber = 12;
+        switch (monthNumber) {
+            case 12, 1, 2:
+                System.out.println("Это зима!");
+                break;
+            case 6, 7, 8:
+                System.out.println("Это лето");
+                break;
+            case 9, 10, 11:
+                System.out.println("Это осень");
+                break;
+            case 3, 4, 5:
+                System.out.println("Это весна");
+            default:
+                System.out.println("В году всего 12 месяцев");
         }
     }
 }
